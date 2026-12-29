@@ -2,6 +2,8 @@
 
 A Django web app that turns a text prompt into a short narrated video: it generates a story from the prompt, fetches matching images, synthesizes a voiceover, and stitches everything into a captioned video.
 
+Final-year B.E. project ("Deep Learning for Video Generation"), Department of Information Technology, Lords Institute of Engineering and Technology, Hyderabad. Built by a team of three, supervised by Dr. Ayesha Mariam.
+
 ## How it works
 
 1. **Story generation** (`story.py`) — generates a short story from a user prompt.
